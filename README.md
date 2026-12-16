@@ -11,7 +11,7 @@
 
 ### Aspiring Java Backend Developer
 
-I am a Computer Science graduate with a foundation in Java and backend development. I am currently gaining practical experience as a Java Developer Intern at Zoho.
+I am a Computer Science graduate with a foundation in Java and backend development. I am currently gaining practical experience as a Full Stack java Developer Intern at Zoho.
 
 ---
 
