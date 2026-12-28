@@ -141,7 +141,7 @@ Currently gaining practical experience in a professional software development en
 ## Connect with Me
 
 - **LinkedIn:** [Vijayakumar M](https://www.linkedin.com/in/vijayakumardevforge)
-- **Portfolio:** [vijayakumar-m.vercel.app](https://vijayakumar-m.vercel.app/)
+- **Portfolio:** [vijayakumar.cloud](https://www.vijayakumar.cloud/)
 - **Email:** [vijayakumardevforge@gmail.com](mailto:vijayakumardevforge@gmail.com)
 
 ---
